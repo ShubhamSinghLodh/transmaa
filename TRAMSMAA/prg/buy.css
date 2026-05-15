@@ -1,0 +1,89 @@
+:root {
+  padding: 10px;
+}
+
+.title {
+  text-align: center;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.toggle-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.pill {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.buy {
+  background: var(--buy);
+}
+
+.sell {
+  background: var(--sell);
+}
+
+.inactive {
+  opacity: 0.5;
+}
+
+.vehicle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vehicle-card {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  gap: 8px;
+  background: var(--card);
+  padding: 6px;
+  border-radius: 5px;
+}
+
+.vehicle-photo {
+  background: #333;
+  border-radius: 4px;
+  height: 60px;
+}
+
+.vehicle-meta {
+  font-size: 7px;
+  text-align: center;
+}
+
+.interest-btn {
+  margin-top: 5px;
+  border: none;
+  background: var(--button);
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 6px;
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 8px;
+  background: #f4f4f4;
+  border-top: 1px solid #ddd;
+  font-size: 7px;
+}
+
+.nav-item {
+  text-align: center;
+}
+
+.active {
+  color: orange;
+}

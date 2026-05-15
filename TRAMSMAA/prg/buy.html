@@ -1,0 +1,516 @@
+# buy.html
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buy Vehicles</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="buy.css">
+</head>
+<body>
+
+  <main class="page">
+    <div class="phones">
+
+      <article class="phone">
+
+        <div class="phone-header">
+          <div class="brand-mark">
+            <span>Tran</span><span class="accent">S</span><span>Maa</span>
+          </div>
+          <span class="info">&#9432;</span>
+        </div>
+
+        <div class="content">
+
+          <h2 class="title">Commercial Vehicles</h2>
+
+          <div class="toggle-row">
+            <button class="pill buy">BUY</button>
+            <button class="pill sell inactive">SELL</button>
+          </div>
+
+          <div class="vehicle-list">
+
+            <div class="vehicle-card">
+              <div class="vehicle-photo"></div>
+
+              <div class="vehicle-meta">
+                kia<br>
+                Vehicle Model:<br>
+                carival<br>
+                Years of Vehicle:<br>
+                2021
+
+                <div>
+                  <button class="interest-btn">Interested to buy</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle-photo"></div>
+
+              <div class="vehicle-meta">
+                mahindra<br>
+                Vehicle Model:<br>
+                tuv300<br>
+                Years of Vehicle:<br>
+                2017
+
+                <div>
+                  <button class="interest-btn">Interested to buy</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle-photo truck"></div>
+
+              <div class="vehicle-meta">
+                tata<br>
+                Vehicle Model:<br>
+                alto<br>
+                Years of Vehicle:<br>
+                2017
+
+                <div>
+                  <button class="interest-btn">Interested to buy</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="nav">
+          <div class="nav-item"><span>&#128666;</span><span>Loads</span></div>
+          <div class="nav-item active"><span>&#128663;</span><span>Sell & Buy</span></div>
+          <div class="nav-item"><span>&#128214;</span><span>Finance</span></div>
+          <div class="nav-item"><span>&#128100;</span><span>Fuel</span></div>
+          <div class="nav-item"><span>&#8962;</span><span>Home</span></div>
+        </div>
+
+      </article>
+
+    </div>
+  </main>
+
+  <script src="buy.js"></script>
+</body>
+</html>
+```
+
+---
+
+# buy.css
+
+```css
+:root {
+  --page-bg: #f7f2eb;
+  --paper: #fffdfa;
+  --ink: #241a16;
+  --frame: #6d625d;
+  --line: #e9dfd7;
+  --header-bg: #f7f6f4;
+  --buy: #f5a120;
+  --sell: #2f8a39;
+  --card: #9be2dd;
+  --button: #f3ecff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--page-bg);
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.phone {
+  width: 190px;
+  min-height: 380px;
+  border: 2px solid var(--frame);
+  background: #fff;
+  overflow: hidden;
+}
+
+.phone-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  background: var(--header-bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand-mark {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.accent {
+  color: orange;
+}
+
+.content {
+  padding: 10px;
+}
+
+.title {
+  text-align: center;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.toggle-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.pill {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.buy {
+  background: var(--buy);
+}
+
+.sell {
+  background: var(--sell);
+}
+
+.inactive {
+  opacity: 0.5;
+}
+
+.vehicle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vehicle-card {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  gap: 8px;
+  background: var(--card);
+  padding: 6px;
+  border-radius: 5px;
+}
+
+.vehicle-photo {
+  background: #333;
+  border-radius: 4px;
+  height: 60px;
+}
+
+.vehicle-meta {
+  font-size: 7px;
+  text-align: center;
+}
+
+.interest-btn {
+  margin-top: 5px;
+  border: none;
+  background: var(--button);
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 6px;
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 8px;
+  background: #f4f4f4;
+  border-top: 1px solid #ddd;
+  font-size: 7px;
+}
+
+.nav-item {
+  text-align: center;
+}
+
+.active {
+  color: orange;
+}
+```
+
+---
+
+# buy.js
+
+```javascript
+const interestButtons = document.querySelectorAll(".interest-btn");
+
+interestButtons.forEach(function(button) {
+  button.addEventListener("click", function() {
+    alert("Interest sent successfully!");
+  });
+});
+```
+
+---
+
+# sell.html
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Vehicles</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="sell.css">
+</head>
+<body>
+
+  <main class="page">
+
+    <article class="phone">
+
+      <div class="phone-header">
+        <div class="brand-mark">
+          <span>Tran</span><span class="accent">S</span><span>Maa</span>
+        </div>
+        <span class="info">&#9432;</span>
+      </div>
+
+      <div class="content">
+
+        <h2 class="title">Commercial Vehicles</h2>
+
+        <div class="toggle-row">
+          <button class="pill buy inactive">BUY</button>
+          <button class="pill sell">SELL</button>
+        </div>
+
+        <form id="sellForm">
+
+          <div class="field">
+            <input type="text" placeholder="Name">
+          </div>
+
+          <div class="field">
+            <input type="tel" placeholder="Phone Number">
+          </div>
+
+          <div class="field">
+            <input type="text" placeholder="Vehicle No">
+          </div>
+
+          <div class="field">
+            <input type="text" placeholder="Vehicle Model">
+          </div>
+
+          <div class="field">
+            <input type="text" placeholder="RC No">
+          </div>
+
+          <div class="field">
+            <input type="text" placeholder="Years of Vehicle">
+          </div>
+
+          <div class="upload-title">Upload Images</div>
+
+          <div class="upload-grid">
+
+            <div class="upload-item">
+              <span>Front side</span>
+              <div class="upload-box">📷</div>
+            </div>
+
+            <div class="upload-item">
+              <span>Back side</span>
+              <div class="upload-box">📷</div>
+            </div>
+
+            <div class="upload-item">
+              <span>Right side</span>
+              <div class="upload-box">📷</div>
+            </div>
+
+            <div class="upload-item">
+              <span>Left side</span>
+              <div class="upload-box">📷</div>
+            </div>
+
+          </div>
+
+          <button class="save-btn">Save Data</button>
+
+        </form>
+      </div>
+
+    </article>
+
+  </main>
+
+  <script src="sell.js"></script>
+</body>
+</html>
+```
+
+---
+
+# sell.css
+
+```css
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f7f2eb;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.phone {
+  width: 190px;
+  border: 2px solid #6d625d;
+  background: white;
+}
+
+.phone-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.brand-mark {
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.accent {
+  color: orange;
+}
+
+.content {
+  padding: 10px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.toggle-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.pill {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  color: white;
+}
+
+.buy {
+  background: orange;
+}
+
+.sell {
+  background: green;
+}
+
+.inactive {
+  opacity: 0.5;
+}
+
+.field {
+  margin-bottom: 8px;
+}
+
+.field input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.upload-title {
+  margin: 10px 0;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.upload-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.upload-item {
+  text-align: center;
+}
+
+.upload-box {
+  height: 50px;
+  background: #eef5ff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.save-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 8px;
+  border: none;
+  background: #ff5b45;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+```
+
+---
+
+# sell.js
+
+```javascript
+const sellForm = document.getElementById("sellForm");
+
+sellForm.addEventListener("submit", function(event) {
+  event.preventDefault();
+  alert("Vehicle details saved successfully.");
+});
+```
